@@ -24,6 +24,7 @@ The modified files included:
 - config.vhd
 - noelvmp_jtag.xdc
 - MIG configuration files
+- Makefile
 
 ## Result
 
