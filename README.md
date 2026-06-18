@@ -25,3 +25,5 @@ This repository contains the files modified during successful bring-up and valid
 
 The original GRLIB distribution is required. These files are intended to be applied to a standard GRLIB installation.
 
+#Release link
+https://github.com/AakarshSingh1707/noelv-zcu104-bringup-fixes/releases/tag/v1.0
