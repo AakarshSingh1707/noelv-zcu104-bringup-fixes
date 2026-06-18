@@ -22,6 +22,7 @@ This repository contains the files modified during successful bring-up and valid
 - designs/noelv-xilinx-zcu104/noelvmp.vhd
 - designs/noelv-xilinx-zcu104/config.vhd
 - designs/noelv-xilinx-zcu104/noelvmp_jtag.xdc
+- designs/noelv-xilinx-zcu104/Makefile
 
 The original GRLIB distribution is required. These files are intended to be applied to a standard GRLIB installation.
 
